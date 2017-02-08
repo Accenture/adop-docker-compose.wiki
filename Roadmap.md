@@ -91,7 +91,7 @@ Compatibility
 * Fixes
  * Fixing platform jobs to a set version of adop-platform-management. [PR-11](https://github.com/Accenture/adop-platform-management/pull/11)
 
-## Nice-To-Have
+## Desideratum
 These items are things we have identified that we are interested in, and welcome contribution on, that will be allocated to an existing or future release once a PR exists for the functionality.
 
 * Enhancements
