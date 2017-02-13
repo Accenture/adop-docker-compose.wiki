@@ -83,6 +83,7 @@ The highlight of this release is added support for Docker-based platform extensi
 
 * Core and Provisioning Enhancements
  * Added docker-based platform support to Load_Platform_Extension Jenkins job. [PR-22](https://github.com/Accenture/adop-platform-management/pull/22)
+ * Adding Ansible platform extension (https://github.com/aliciasteen/adop-platform-extension-ansible)
  * Adding IP detection of deployment environment to reduce sleep time. [PR-22](https://github.com/Accenture/adop-cartridge-java/pull/22)
  * Adding default environment dashboard configuration. [PR-2](https://github.com/Accenture/adop-cartridge-java/pull/2)
  * Adding support for docker4mac. [PR-148](https://github.com/Accenture/adop-docker-compose/pull/148)
