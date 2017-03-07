@@ -69,7 +69,6 @@ In this release, we expect a version upgrade of Compose file format to v2 to com
  * Adding dynamic loading of cartridge list. [PR-32](https://github.com/Accenture/adop-platform-management/pull/32)
  * Allowing user to load a dynamic list of cartridges in Load_Cartridge to consume new cartridges without updating job. <ADOPP-351>
  * Allowing user to run Load_Cartridge from the root of Jenkins master so that cartridge could be loaded into a specific workspace and project <ADOPP-352>
- * Ability to deploy the cartridge loader to new PSE masters so that customers can load cartridges. <ADOPP-353>
  * CloudFormation for Hardened ADOP. <ADOPP-367>
  * Updating Jenkins image version. [PR-187](https://github.com/Accenture/adop-docker-compose/pull/187), [PR-186](https://github.com/Accenture/adop-docker-compose/pull/186), [PR-178](https://github.com/Accenture/adop-docker-compose/pull/178)
  * Enabling support for on-premise LDAP. [PR-6](https://github.com/Accenture/adop-nexus/pull/6)
